@@ -1,0 +1,31 @@
+# Build artifacts & compiled binaries (publish via GitHub Releases)
+*.exe
+*.dll
+*.pdb
+*.tmp
+*.tmp.*
+TesseraHost.*
+TesseraCore.cs
+
+# Certificates & private keys
+*.cer
+*.crt
+*.pfx
+*.p12
+*.key
+
+# Local MachineGuid backups & logs
+tessera.guid.*.txt
+machine.guid.*.txt
+*.log
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# Editor & OS clutter
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
